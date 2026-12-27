@@ -1,254 +1,532 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hossin Ahmmed — MCA student, educator and technology enthusiast interested in AI, robotics and computing.">
+    <meta name="author" content="Hossin Ahmmed">
 
-    <title>Hossin Ahmmed | Personal Website</title>
-    <link rel="stylesheet" href="style.css">
-<meta name="google-site-verification" content="iJReh3zU1RXXxFqSmmhq3HjG4UiiL3_CrWMqY5HaNn8" />
+    <title>Hossin Ahmmed | Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css?v=3">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- Navigation -->
-    <nav>
-        <h2>Hossin Ahmmed</h2>
+<header class="navbar">
+    <a href="#home" class="logo">HA<span>.</span></a>
 
+    <nav id="navMenu">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#education">Education</a>
+        <a href="#research">Research</a>
         <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
         <a href="#teaching">Teaching</a>
-        <a href="#vision">Vision</a>
         <a href="#contact">Contact</a>
     </nav>
 
+    <div class="nav-actions">
+        <button id="themeToggle" aria-label="Change theme">☀</button>
+        <button id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+</header>
 
-    <!-- Home Section -->
-   <section id="home">
+<main>
 
-    <div class="home-text">
+<!-- HOME -->
+<section id="home" class="hero">
 
-        <p class="welcome">
-            WELCOME TO MY PERSONAL WEBSITE
+    <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY PERSONAL WEBSITE</p>
+
+        <h1>Hossin <span>Ahmmed</span></h1>
+
+        <h2>Exploring technology, building ideas, and sharing knowledge.</h2>
+
+        <p class="hero-role">
+            MCA Student · Technology Enthusiast · Educator
         </p>
 
-        <h1>
-            Hi, I'm <span>Hossin Ahmmed</span>
-        </h1>
+        <p class="hero-description">
+            Interested in mathematics, computing, Artificial Intelligence
+            and robotics. Passionate about learning, teaching and exploring
+            how ideas can become practical solutions.
+        </p>
 
-        <h2>
-            MCA Student | Technology Enthusiast | Educator
-        </h2>
+        <div class="hero-buttons">
+            <a href="#about" class="btn primary-btn">Explore My Journey</a>
+            <a href="#contact" class="btn secondary-btn">Contact Me</a>
+        </div>
+
+        <div class="hero-tags">
+            <span>Creative</span>
+            <span>Innovative</span>
+            <span>Educator</span>
+        </div>
+    </div>
+
+    <div class="hero-image-area">
+        <img src="images/profile.jpg"
+             alt="Hossin Ahmmed"
+             class="profile-image">
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="section">
+
+    <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+        <p>A little about my journey, interests and perspective.</p>
+    </div>
+
+    <div class="about-content">
+
+        <div class="about-main">
+            <h3>A curious mind with a passion for learning.</h3>
+
+            <p>
+                I am an MCA student with a strong interest in logical thinking,
+                computing, Artificial Intelligence and robotics. Mathematics
+                has always been one of my strengths, and I enjoy understanding
+                how logical ideas can be transformed into practical solutions
+                through technology.
+            </p>
+
+            <p>
+                My curiosity about technology began in childhood, inspired by
+                imaginative worlds of robotics and futuristic inventions.
+                What started as fascination gradually developed into an
+                interest in understanding how things work and how simple
+                ideas can become useful creations.
+            </p>
+
+            <p>
+                Alongside my academic journey, I have developed a genuine
+                passion for teaching. What initially began as a necessity
+                gradually became a meaningful experience. Teaching has helped
+                me strengthen my own understanding while supporting others
+                in their learning journey.
+            </p>
+
+            <p>
+                Beyond academics, I enjoy chess, cricket and fitness.
+                I believe meaningful progress comes from having a clear
+                purpose, remaining accountable for one's actions, treating
+                others fairly and continuing to learn and improve.
+            </p>
+        </div>
+
+        <div class="about-highlights">
+
+            <div class="highlight-card">
+                <span>🎓</span>
+                <h3>MCA Student</h3>
+                <p>Tripura University</p>
+            </div>
+
+            <div class="highlight-card">
+                <span>💻</span>
+                <h3>Technology</h3>
+                <p>Computing, AI and Robotics</p>
+            </div>
+
+            <div class="highlight-card">
+                <span>📚</span>
+                <h3>Educator</h3>
+                <p>5 years of teaching</p>
+            </div>
+
+            <div class="highlight-card">
+                <span>🧠</span>
+                <h3>Logical Thinking</h3>
+                <p>Mathematics and problem solving</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- EDUCATION -->
+<section id="education" class="section alternate-section">
+
+    <div class="section-heading">
+        <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
+        <h2>Education & <span>Journey</span></h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="timeline-card">
+                <span class="timeline-year">2026 – Present</span>
+                <h3>Master of Computer Applications (MCA)</h3>
+                <h4>Tripura University</h4>
+                <p>
+                    Exploring computer science, programming, research
+                    and emerging technologies, with interests in AI,
+                    robotics and intelligent computing.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-card">
+                <span class="timeline-year">2025</span>
+                <h3>Bachelor of Science — PCM</h3>
+                <h4>Physics, Chemistry and Mathematics</h4>
+                <p>
+                    My undergraduate journey included a challenging
+                    academic phase. I faced seven back papers, including
+                    four in Mathematics, but chose not to give up.
+                </p>
+                <p>
+                    Through perseverance, hard work and trust in Allah,
+                    I cleared all my pending papers within eight months.
+                    That experience taught me patience, resilience and
+                    the importance of consistent effort.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-card">
+                <span class="timeline-year">CUET-PG</span>
+                <h3>MCA Entrance Examination</h3>
+                <p>
+                    Secured a strong entrance score and ranked among
+                    the top two candidates in my admission batch
+                    based on admission marks.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-card">
+                <span class="timeline-year">Higher Secondary</span>
+                <h3>Class 11–12 — PCM</h3>
+                <p>
+                    Studied Physics, Chemistry and Mathematics.
+                    Scored <strong>81/100 in Mathematics</strong>
+                    in Class 12.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-card">
+                <span class="timeline-year">Secondary Education</span>
+                <h3>Class 10</h3>
+                <p>
+                    Scored <strong>90/100 in Mathematics</strong>.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- RESEARCH -->
+<section id="research" class="section">
+
+    <div class="section-heading">
+        <p class="eyebrow">ACADEMIC EXPLORATION</p>
+        <h2>Research & <span>Interests</span></h2>
+    </div>
+
+    <div class="research-card">
+        <p class="eyebrow">CURRENT RESEARCH AREA</p>
+
+        <h3>Underwater Wireless Sensor Networks (UWSNs)</h3>
 
         <p>
-            I am building my journey in computer science,
-            programming, data science and artificial intelligence.
+            I am currently exploring Underwater Wireless Sensor Networks
+            as part of my MCA research work under the supervision of
+            <strong>Dr. Alak Roy</strong>.
         </p>
 
-        <a href="#about" class="home-button">
-            Explore My Journey
+        <p>
+            My primary area of interest is routing in UWSNs, particularly
+            the application of Q-learning to develop intelligent and
+            energy-efficient routing approaches.
+        </p>
+
+        <p>
+            I am interested in understanding how reinforcement learning
+            can help improve routing decisions, network efficiency and
+            communication reliability in challenging underwater environments.
+        </p>
+
+        <div class="research-tags">
+            <span>UWSNs</span>
+            <span>Q-Learning</span>
+            <span>Reinforcement Learning</span>
+            <span>Energy-Efficient Routing</span>
+            <span>Network Optimization</span>
+        </div>
+    </div>
+
+    <div class="interest-grid">
+        <div class="interest-card">
+            <span>🤖</span>
+            <h3>Artificial Intelligence</h3>
+            <p>Understanding intelligent systems and their applications.</p>
+        </div>
+
+        <div class="interest-card">
+            <span>⚙️</span>
+            <h3>Robotics</h3>
+            <p>Exploring how logic, computing and machines work together.</p>
+        </div>
+
+        <div class="interest-card">
+            <span>🌐</span>
+            <h3>Computer Networks</h3>
+            <p>Learning about communication, routing and network systems.</p>
+        </div>
+    </div>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="section alternate-section">
+
+    <div class="section-heading">
+        <p class="eyebrow">WHAT I AM LEARNING</p>
+        <h2>Skills & <span>Technologies</span></h2>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>Programming</h3>
+            <div class="skill-list">
+                <span>C Programming <small>Basic</small></span>
+                <span>Python <small>Basic</small></span>
+                <span>Assembly Language <small>Fundamentals</small></span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Tools & Environments</h3>
+            <div class="skill-list">
+                <span>Visual Studio Code</span>
+                <span>NS-3 Simulator <small>Basic</small></span>
+                <span>Fedora Linux</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Computer Science Foundations</h3>
+            <div class="skill-list">
+                <span>Mathematical Foundations for CS</span>
+                <span>Logical Thinking</span>
+                <span>Problem Solving</span>
+                <span>Network Simulation Fundamentals</span>
+            </div>
+        </div>
+
+    </div>
+
+    <p class="skills-note">
+        I am continuously developing my programming, simulation
+        and problem-solving skills through coursework and research.
+    </p>
+</section>
+
+
+<!-- TEACHING -->
+<section id="teaching" class="section">
+
+    <div class="section-heading">
+        <p class="eyebrow">SHARING KNOWLEDGE</p>
+        <h2>Teaching & <span>Education</span></h2>
+    </div>
+
+    <div class="teaching-card">
+        <div class="teaching-number">05+</div>
+
+        <div>
+            <h3>Years of Teaching Experience</h3>
+            <p>
+                I have been teaching Mathematics and Science for the
+                past five years, working with students from Classes 6 to 10.
+            </p>
+            <p>
+                Teaching has strengthened my subject knowledge, improved
+                my ability to explain complex concepts and given me the
+                opportunity to support students in their academic development.
+            </p>
+        </div>
+    </div>
+
+    <div class="teaching-subjects">
+        <div>
+            <span>📐</span>
+            <h3>Mathematics</h3>
+            <p>Classes 6–10</p>
+        </div>
+
+        <div>
+            <span>🔬</span>
+            <h3>Science</h3>
+            <p>Classes 6–10</p>
+        </div>
+    </div>
+
+    <div class="future-goal">
+        <h3>Looking Ahead</h3>
+        <p>
+            I plan to expand my teaching into higher-level Mathematics
+            for Classes 11–12 and Computer Science and Computer Applications.
+        </p>
+    </div>
+</section>
+
+
+<!-- INTERESTS -->
+<section id="interests" class="section alternate-section">
+
+    <div class="section-heading">
+        <p class="eyebrow">BEYOND THE CLASSROOM</p>
+        <h2>Personal <span>Interests</span></h2>
+    </div>
+
+    <div class="interest-grid personal-interest-grid">
+
+        <div class="interest-card">
+            <span>♟️</span>
+            <h3>Chess</h3>
+            <p>A game of strategy, patience and thoughtful decisions.</p>
+        </div>
+
+        <div class="interest-card">
+            <span>🏏</span>
+            <h3>Cricket</h3>
+            <p>Enjoying teamwork, competition and sportsmanship.</p>
+        </div>
+
+        <div class="interest-card">
+            <span>💪</span>
+            <h3>Fitness</h3>
+            <p>Discipline and continuous personal development.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+
+    <div class="section-heading">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Contact & <span>Online Presence</span></h2>
+        <p>Feel free to connect with me through these platforms.</p>
+    </div>
+
+    <div class="contact-card">
+        <span class="contact-icon">✉</span>
+        <div>
+            <h3>Email</h3>
+            <a href="mailto:pgo111538@gmail.com">pgo111538@gmail.com</a>
+        </div>
+    </div>
+
+    <div class="social-grid">
+
+        <a href="https://github.com/hossin2001" target="_blank" rel="noopener noreferrer" class="social-card">
+            <span>💻</span>
+            <div><h3>GitHub</h3><p>Projects and coding</p></div>
+            <b>↗</b>
+        </a>
+
+        <a href="https://in.linkedin.com/in/hossin-ahmmed-0924bb42a" target="_blank" rel="noopener noreferrer" class="social-card">
+            <span>🔗</span>
+            <div><h3>LinkedIn</h3><p>Professional profile</p></div>
+            <b>↗</b>
+        </a>
+
+        <a href="https://share.google/YHdxIUleSnz3iQQJH" target="_blank" rel="noopener noreferrer" class="social-card">
+            <span>♟️</span>
+            <div><h3>Chess.com</h3><p>Chess profile</p></div>
+            <b>↗</b>
+        </a>
+
+        <a href="https://share.google/bKWIFboKz6K7OUcwR" target="_blank" rel="noopener noreferrer" class="social-card">
+            <span>🏏</span>
+            <div><h3>CricHeroes</h3><p>Cricket profile</p></div>
+            <b>↗</b>
+        </a>
+
+        <a href="https://share.google/QrgszUyEpEckNZv61" target="_blank" rel="noopener noreferrer" class="social-card">
+            <span>📍</span>
+            <div><h3>Google Maps</h3><p>Maps profile</p></div>
+            <b>↗</b>
         </a>
 
     </div>
-
-
-    <div class="home-photo">
-
-        <img src="profile.jpg" alt="Hossin Ahmmed">
-
-    </div>
-
 </section>
 
+</main>
 
-    <!-- About Section -->
-    <section id="about">
+<footer class="footer">
+    <a href="#home" class="logo">HA<span>.</span></a>
+    <p>Exploring technology, building ideas, and sharing knowledge.</p>
+    <p class="copyright">© <span id="year"></span> Hossin Ahmmed. All rights reserved.</p>
+</footer>
 
-    <h2>About Me</h2>
+<script>
+    const themeToggle = document.getElementById("themeToggle");
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
 
-    <p>
-        Hello! I'm Hossin Ahmmed, an MCA student with a
-        background in Physics, Chemistry and Mathematics.
-    </p>
+    const savedTheme = localStorage.getItem("website-theme");
 
-    <p>
-        My journey into computer science began with my
-        decision to explore programming, computers and
-        modern technology more deeply.
-    </p>
+    if (savedTheme === "light") {
+        document.body.classList.add("light-theme");
+    }
 
-    <p>
-        I am currently developing my skills in Python,
-        C, data analytics, machine learning and artificial
-        intelligence.
-    </p>
+    function updateThemeIcon() {
+        themeToggle.textContent =
+            document.body.classList.contains("light-theme") ? "☾" : "☀";
+    }
 
-    <p>
-        Alongside my academic journey, I also work in
-        education and tuition. Teaching allows me to share
-        knowledge while continuously strengthening my own
-        understanding.
-    </p>
+    updateThemeIcon();
 
-    <p>
-        I believe in learning continuously, building
-        practical projects and using technology to solve
-        meaningful problems.
-    </p>
+    themeToggle.addEventListener("click", function () {
+        document.body.classList.toggle("light-theme");
 
-</section>
+        const theme = document.body.classList.contains("light-theme")
+            ? "light" : "dark";
 
-    </section>
+        localStorage.setItem("website-theme", theme);
+        updateThemeIcon();
+    });
 
+    menuToggle.addEventListener("click", function () {
+        navMenu.classList.toggle("active");
+    });
 
-    <!-- Education Section -->
-    <section id="education">
+    document.querySelectorAll("#navMenu a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            navMenu.classList.remove("active");
+        });
+    });
 
-        <h2>Education</h2>
-
-        <h3>Master of Computer Applications (MCA)</h3>
-
-        <p>
-            Tripura University
-        </p>
-
-        <h3>B.Sc. — Physics, Chemistry and Mathematics</h3>
-
-        <p>
-            Bachelor's degree with a PCM background.
-        </p>
-
-    </section>
-
-
-    <!-- Skills Section -->
-    <section id="skills">
-
-        <h2>Skills & Learning</h2>
-
-        <h3>Programming</h3>
-
-        <ul>
-            <li>Python</li>
-            <li>C</li>
-        </ul>
-
-        <h3>Data & Analytics</h3>
-
-        <ul>
-            <li>SQL</li>
-            <li>Data Analytics</li>
-            <li>Excel</li>
-        </ul>
-
-        <h3>Future Focus</h3>
-
-        <ul>
-            <li>Machine Learning</li>
-            <li>Artificial Intelligence</li>
-            <li>Data Science</li>
-        </ul>
-
-    </section>
-
-
-    <!-- Projects Section -->
-    <section id="projects">
-
-        <h2>Projects</h2>
-
-        <h3>
-            Student Performance Prediction &
-            Personalized Learning System
-        </h3>
-
-        <p>
-            A machine learning project focused on
-            predicting student performance and providing
-            personalized learning recommendations.
-        </p>
-
-        <h3>Future Projects</h3>
-
-        <p>
-            This section will grow as I build more
-            projects in programming, data science,
-            artificial intelligence and technology.
-        </p>
-
-    </section>
-
-
-    <!-- Teaching Section -->
-    <section id="teaching">
-
-        <h2>Teaching</h2>
-
-        <p>
-            Alongside my academic journey, I am involved
-            in tuition and education.
-        </p>
-
-        <p>
-            Teaching helps me develop communication skills
-            and strengthen my own understanding of concepts.
-        </p>
-
-    </section>
-
-
-    <!-- Vision Section -->
-    <section id="vision">
-
-        <h2>My Vision</h2>
-
-        <p>
-            My goal is to become highly capable in
-            technology, particularly in artificial
-            intelligence, data science and software
-            development.
-        </p>
-
-        <p>
-            I want to use technology and creativity to
-            build useful solutions and eventually create
-            innovative products of my own.
-        </p>
-
-    </section>
-
-
-    <!-- Contact Section -->
-    <section id="contact">
-
-        <h2>Contact</h2>
-
-        <p>
-            Connect with me through my professional
-            profiles.
-        </p>
-
-        <p>
-            GitHub | LinkedIn | Email
-        </p>
-
-    </section>
-
-
-    <!-- Footer -->
-    <footer>
-
-        <p>
-            © 2026 Hossin Ahmmed
-        </p>
-
-    </footer>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 
 </body>
-
 </html>
